@@ -1,0 +1,40 @@
+<div id="letter-container">
+
+    <div class="letter-window">
+
+        <h1 id="letter-title">
+            তুমি কি আমায় রাজ্যের রানি হবে <br>
+            (answer yes or no)?
+        </h1>
+
+        <img src="cat-heart.gif" class="cat" id="letter-cat" alt="Cat Heart">
+
+        <div class="buttons" id="letter-buttons">
+
+            <!-- YES BUTTON -->
+            <img src="yes.png" class="btn yes-btn" alt="Yes" id="yesBtn">
+
+            <!-- NO BUTTON -->
+            <div class="no-wrapper">
+                <img src="no.png" class="btn no-btn" alt="No">
+            </div>
+
+        </div>
+
+        <!-- FINAL TEXT -->
+        <div id="final-text" class="final-text" style="display: none;">
+            <h2>I Love You to বউ জানু ❤️</h2>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    const yesBtn = document.getElementById("yesBtn");
+    const finalText = document.getElementById("final-text");
+
+    yesBtn.addEventListener("click", () => {
+        finalText.style.display = "block";
+    });
+  </script>
